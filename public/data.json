@@ -1,0 +1,118 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "role": "MANAGER",
+      "fullName": "Quản Trị Viên",
+      "email": "admin@hrm.pro",
+      "phone": "0987654321",
+      "joinDate": "2023-01-01",
+      "baseSalary": 20000000,
+      "avatar": ""
+    },
+    {
+      "id": "bsjscozwb",
+      "username": "tungkk",
+      "password": "123456",
+      "role": "EMPLOYEE",
+      "fullName": "Nguyễn Văn Tùng",
+      "email": "tungkk@gmail.com",
+      "phone": "0909080605",
+      "joinDate": "2026-01-08",
+      "baseSalary": 40000000,
+      "position": "Chuyên viên ",
+      "departmentId": "d2"
+    },
+    {
+      "id": "qvzkwhicx",
+      "username": "truongkk",
+      "password": "123456",
+      "role": "EMPLOYEE",
+      "fullName": "Nguyễn Trưởng",
+      "email": "nguyentruong@gmail.com",
+      "phone": "0806050302",
+      "joinDate": "2026-01-08",
+      "baseSalary": 50000000,
+      "position": "Trưởng phòng",
+      "departmentId": "d3"
+    },
+    {
+      "id": "9si10oksc",
+      "role": "EMPLOYEE",
+      "joinDate": "2026-01-08",
+      "username": "vanakkk",
+      "fullName": "Nguyen Van A",
+      "email": "nguyenvana@gmail.com",
+      "phone": "0909080806",
+      "position": "Thư ký",
+      "departmentId": "d3",
+      "baseSalary": 10000000
+    }
+  ],
+  "departments": [
+    {
+      "id": "d1",
+      "name": "Phòng Nhân sự"
+    },
+    {
+      "id": "d2",
+      "name": "Phòng Kỹ thuật"
+    },
+    {
+      "id": "d3",
+      "name": "Phòng Kinh doanh"
+    },
+    {
+      "id": "dbojl6",
+      "name": "Phòng tài chính"
+    }
+  ],
+  "attendances": [
+    {
+      "id": "cqrug23d4",
+      "userId": "qvzkwhicx",
+      "date": "2026-01-08",
+      "checkIn": "12:09",
+      "status": "Late",
+      "checkOut": "12:10"
+    }
+  ],
+  "leaveRequests": [
+    {
+      "id": "h956897il",
+      "userId": "qvzkwhicx",
+      "type": "Nghỉ ốm",
+      "startDate": "2026-01-08",
+      "endDate": "2026-01-10",
+      "reason": "Đi khám bệnh",
+      "status": "Approved",
+      "createdAt": "2026-01-08T05:10:23.197Z"
+    }
+  ],
+  "payrolls": [
+    {
+      "id": "fux2oi9gz",
+      "userId": "qvzkwhicx",
+      "month": 1,
+      "year": 2026,
+      "baseSalary": 50000000,
+      "allowance": 500000,
+      "bonus": 3000000,
+      "penalty": 50000,
+      "status": "Pending",
+      "total": 53450000
+    }
+  ],
+  "contracts": [],
+  "notifications": [
+    {
+      "id": "n1",
+      "title": "Chào mừng bạn đến với HRM Pro",
+      "content": "Hệ thống quản lý nhân sự chính thức đi vào hoạt động.",
+      "date": "2024-01-01T00:00:00.000Z",
+      "isRead": false
+    }
+  ]
+}
